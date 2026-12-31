@@ -1,4 +1,19 @@
 
+
+/*
+ * Problem: Two Sum
+ * LeetCode: https://leetcode.com/problems/two-sum/
+ *
+ * Approach:
+ * Use a HashMap to store previously visited numbers
+ * and their indices. For each number, calculate its
+ * complement and check whether it already exists.
+ *
+ * Time Complexity: O(n) average
+ * Space Complexity: O(n)
+ */
+
+package Hashing;
 import java.util.HashMap;
 
 class TwoSum {
