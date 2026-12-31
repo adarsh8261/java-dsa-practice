@@ -6,7 +6,7 @@ The goal of this repository is to strengthen problem-solving skills, understand 
 
 ## 📊 Progress
 
-- **Problems Solved:** 50
+- **LeetCode Problems Solved:** 44
 - **Programming Language:** Java
 - **Practice Platform:** LeetCode
 
